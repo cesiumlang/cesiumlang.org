@@ -56,7 +56,8 @@ fi
 # page had before it came from Skein
 pages='spec/index.md|spec|1|
 spec/lexical.md|spec, lexical|2|
-spec/s0.md|spec, grammar, s0|3|/spec/s0-grammar/index.html'
+spec/s0.md|spec, grammar, s0|3|/spec/s0-grammar/index.html
+spec/coverage.md|spec, coverage|4|'
 
 rm -rf "$dest/spec" "$dest/proposals"
 take () { # SOURCE TARGET TAGS SORTORDER ALIASES
