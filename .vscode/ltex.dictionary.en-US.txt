@@ -93,6 +93,7 @@ MSVC
 msvc
 msvcrtd
 Namespacing
+NASM
 nchars
 nfields
 nfstack
