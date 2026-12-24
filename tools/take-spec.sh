@@ -79,6 +79,8 @@ take () { # SOURCE TARGET TAGS SORTORDER ALIASES
   } > "$2"
 }
 while IFS='|' read -r path tags order aliases; do
+  # a release from before a page has none (v0.1.0 and coverage.md; #65)
+  [ -e "$out/$path" ] || continue
   take "$out/$path" "$dest/$path" "$tags" "$order" "$aliases"
 done <<< "$pages"
 # the rest of spec/, and every proposal
